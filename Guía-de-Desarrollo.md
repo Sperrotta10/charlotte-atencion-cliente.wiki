@@ -37,6 +37,8 @@ Define la URL y el método HTTP.
 
 ## Referencia de Métodos HTTP
 
+https://http.cat/ --> Pagina Web que explica los códigos de respuesta HTTP
+
 | Método | Uso Principal | Validación Típica | Respuesta Exitosa |
 | :--- | :--- | :--- | :--- |
 | **GET** | Consultas | `req.query` (filtros) o `req.params` (IDs) | `200 OK` |
